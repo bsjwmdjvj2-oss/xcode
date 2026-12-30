@@ -28,13 +28,6 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
-    "hyperframes-docs": {
-      "commit": "d7488dbda0647ab8fe935471b48ee0967d6638ca",
-      "computedHash": "a11abf80cdf68493b0f2ea8e5beefbe1d6151b733283c41257dc0cd9c62855b0",
-      "skillPath": "docs/skill.md",
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github"
-    },
     "hyperframes-registry": {
       "commit": "d7488dbda0647ab8fe935471b48ee0967d6638ca",
       "computedHash": "e42dc988157fc59f9ec9f0b0cc4b8e6b597519970b0c845ffa035920cbeda06a",
