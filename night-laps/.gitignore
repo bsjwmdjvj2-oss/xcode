@@ -1,0 +1,7 @@
+assets/*.mp4
+assets/*.m4a
+renders/
+snapshots/
+.hyperframes/
+.media/
+node_modules/
